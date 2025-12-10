@@ -10,4 +10,3 @@ spec:
   type: website
   lifecycle: experimental
   owner: "group:default/guests"
-  scaffoldedFrom: template:default/create-react-app-template
