@@ -1,0 +1,8 @@
+site_name: "react-app-template-on-gitlab"
+site_description: 
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core
