@@ -2,6 +2,7 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: "react-app-template-on-gitlab"
+  description: ${{values.description | dump}}
   annotations:
     github.com/project-slug: dzemanov/react-app-template-on-gitlab
     backstage.io/techdocs-ref: dir:.
@@ -9,4 +10,3 @@ spec:
   type: website
   lifecycle: experimental
   owner: "group:default/guests"
-  scaffoldedFrom: template:default/create-react-app-on-github-template
