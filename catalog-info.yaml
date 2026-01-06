@@ -8,5 +8,5 @@ metadata:
 spec:
   type: website
   lifecycle: experimental
-  owner: "user:default/guest"
+  owner: "group:default/guests"
   scaffoldedFrom: template:default/create-react-app-on-github-template
